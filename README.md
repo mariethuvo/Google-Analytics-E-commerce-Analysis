@@ -1,4 +1,4 @@
-# Google-Analytics-E-commerce-Analysis
+# Google Analytics E-commerce Analysis
 
 ## 📌 Project Overview
 
